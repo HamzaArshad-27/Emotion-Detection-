@@ -1,0 +1,11 @@
+Python 3.8+
+
+TensorFlow
+
+Scikit-learn
+
+NumPy
+
+Pandas
+
+Matplotlib
